@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Контакты</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+<div class="logo">
+SuperCar
+</div>
+
+<nav class="nav">
+
+<ul>
+
+<li><a href="index.html">Главная</a></li>
+<li><a href="cars.html">Каталог</a></li>
+<li><a href="compare.html">Сравнение</a></li>
+<li><a href="favorites.html">Избранное</a></li>
+<li><a href="contact.html">Контакты</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+
+<main>
+
+<section class="contact">
+
+<h1>
+Связаться с нами
+</h1>
+
+<p>
+Если у вас есть вопросы по автомобилям, напишите нам.
+</p>
+
+
+<form id="contactForm" class="contact-form">
+
+<input 
+type="text"
+id="name"
+placeholder="Ваше имя"
+required
+>
+
+<input 
+type="email"
+id="email"
+placeholder="Email"
+required
+>
+
+<input 
+type="tel"
+id="phone"
+placeholder="Телефон"
+>
+
+<textarea
+id="message"
+placeholder="Ваше сообщение"
+required
+></textarea>
+
+<button class="btn">
+Отправить
+</button>
+
+</form>
+
+<div id="formMessage"></div>
+
+</section>
+
+<footer class="footer">
+
+<div class="footer-grid">
+
+<div>
+
+<h3>SuperCar Marketplace</h3>
+
+<p>
+Мы всегда готовы помочь.
+</p>
+
+</div>
+
+<div>
+
+<h3>Навигация</h3>
+
+<a href="index.html">Главная</a>
+<a href="cars.html">Каталог</a>
+<a href="compare.html">Сравнение</a>
+<a href="favorites.html">
+Избранное <span id="favCounter" class="fav-counter">0</span>
+</a>
+
+</div>
+
+<div>
+
+<h3>Контакты</h3>
+
+<p>Email: info@supercar.com</p>
+<p>Телефон: +7 777 777 7777</p>
+
+</div>
+
+</div>
+
+<p class="copyright">
+2026 SuperCar Marketplace
+</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

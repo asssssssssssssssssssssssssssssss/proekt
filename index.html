@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SuperCar Marketplace</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="header">
+
+<div class="logo">
+SuperCar
+</div>
+
+<nav class="nav">
+
+<ul>
+
+<li>
+<a href="index.html">Главная</a>
+</li>
+
+<li>
+<a href="cars.html">Каталог</a>
+</li>
+
+<li>
+<a href="compare.html">Сравнение</a>
+</li>
+
+<li>
+<a href="favorites.html">
+Избранное <span id="favCounter" class="fav-counter">0</span>
+</a>
+</li>
+
+<li>
+<a href="contact.html">Контакты</a>
+</li>
+
+</ul>
+
+</nav>
+
+</header>
+
+
+<main>
+
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+Лучшие автомобили мира
+</h1>
+
+<p>
+Маркетплейс суперкаров, где можно найти Ferrari, Lamborghini,
+Porsche и другие легендарные автомобили.
+</p>
+
+<a class="hero-button" href="cars.html">
+Смотреть каталог
+</a>
+
+</div>
+
+</section>
+
+
+<section class="features">
+
+<h2>
+Почему выбирают нас
+</h2>
+
+<div class="features-grid">
+
+
+<div class="feature-card">
+
+<h3>
+Большой выбор
+</h3>
+
+<p>
+У нас представлены десятки суперкаров
+со всего мира.
+</p>
+
+</div>
+
+
+<div class="feature-card">
+
+<h3>
+Только проверенные авто
+</h3>
+
+<p>
+Каждый автомобиль проходит
+техническую проверку.
+</p>
+
+</div>
+
+
+<div class="feature-card">
+
+<h3>
+Лучшие цены
+</h3>
+
+<p>
+Мы работаем напрямую с дилерами
+и владельцами.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<section class="popular">
+
+<h2>
+Популярные автомобили
+</h2>
+
+<div class="cars-grid" id="popularCars">
+
+</div>
+
+</section>
+
+
+
+<section class="stats">
+
+<h2>
+Наша статистика
+</h2>
+
+<div class="stats-grid">
+
+
+<div class="stat">
+
+<h3>120+</h3>
+
+<p>
+Автомобилей в каталоге
+</p>
+
+</div>
+
+
+<div class="stat">
+
+<h3>500+</h3>
+
+<p>
+Довольных клиентов
+</p>
+
+</div>
+
+
+<div class="stat">
+
+<h3>15</h3>
+
+<p>
+Брендов автомобилей
+</p>
+
+</div>
+
+
+<div class="stat">
+
+<h3>8</h3>
+
+<p>
+Стран поставщиков
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<section class="brands">
+
+<h2>
+Популярные бренды
+</h2>
+
+<div class="brands-grid">
+
+<div class="brand">Ferrari</div>
+<div class="brand">Lamborghini</div>
+<div class="brand">Porsche</div>
+<div class="brand">BMW</div>
+<div class="brand">Mercedes</div>
+<div class="brand">Audi</div>
+<div class="brand">McLaren</div>
+<div class="brand">Bugatti</div>
+
+</div>
+
+</section>
+
+<section class="newsletter">
+
+<h2>
+Подписаться на новости
+</h2>
+
+<p>
+Получайте информацию о новых автомобилях.
+</p>
+
+<form id="newsletterForm">
+
+<input 
+type="email"
+placeholder="Введите email"
+required
+>
+
+<button type="submit">
+Подписаться
+</button>
+
+</form>
+
+</section>
+
+
+</main>
+
+
+<footer class="footer">
+
+<div class="footer-grid">
+
+<div>
+
+<h3>
+SuperCar Marketplace
+</h3>
+
+<p>
+Лучший маркетплейс автомобилей.
+</p>
+
+</div>
+
+
+<div>
+
+<h3>
+Навигация
+</h3>
+
+<ul>
+
+<li>
+<a href="index.html">Главная</a>
+</li>
+
+<li>
+<a href="cars.html">Каталог</a>
+</li>
+
+<li>
+<a href="compare.html">Сравнение</a>
+</li>
+
+<li>
+<a href="favorites.html">
+Избранное <span id="favCounter" class="fav-counter">0</span>
+</a>
+</li>
+
+</ul>
+
+</div>
+
+
+<div>
+
+<h3>
+Контакты
+</h3>
+
+<p>
+Email: info@supercar.com
+</p>
+
+<p>
+Телефон: +7 777 448 44 33
+</p>
+
+</div>
+
+
+</div>
+
+<p class="copyright">
+2026 SuperCar Marketplace
+</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+<script src="api.js"></script>
+
+</body>
+</html>
